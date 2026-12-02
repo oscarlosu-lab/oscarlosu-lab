@@ -16,7 +16,8 @@
       "v1.3.0-rc.1",
       "v1.4.0",
       "v1.4.0-rc.1",
-      "v1.4.1"
+      "v1.4.1",
+      "v1.4.2"
     ],
     "USBAnywhere": [
       "v3.3.1",
@@ -26,7 +27,8 @@
       "v3.5.0-rc.1",
       "v3.6.0",
       "v3.6.0-rc.1",
-      "v3.6.1"
+      "v3.6.1",
+      "v3.6.2"
     ],
     "USBAnywhere-Android": [
       "v3.3.1",
@@ -43,9 +45,12 @@
       "client-v3.4.0",
       "client-v3.4.1",
       "client-v3.6.1",
+      "client-v3.6.2",
       "server-v3.3.1",
       "server-v3.3.2",
-      "server-v3.5.0"
+      "server-v3.5.0",
+      "server-v3.5.1",
+      "server-v3.5.2"
     ],
     "USBAnywhere-Server": [
       "v3.3.0",
@@ -54,7 +59,13 @@
       "v3.4.0",
       "v3.4.0-rc.1",
       "v3.5.0",
-      "v3.5.0-rc.1"
+      "v3.5.0-rc.1",
+      "v3.5.1",
+      "v3.5.2"
+    ],
+    "VortiLuma": [
+      "v2.0.0",
+      "v2.1.0"
     ],
     "aniimax-es": [],
     "aniimo-homeland-studio": [],
@@ -74,6 +85,7 @@
     "USBAnywhere-Android",
     "USBAnywhere-Downloads",
     "USBAnywhere-Server",
+    "VortiLuma",
     "aniimax-es",
     "aniimo-homeland-studio",
     "greenlight",
