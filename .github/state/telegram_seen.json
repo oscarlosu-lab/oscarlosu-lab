@@ -5,7 +5,8 @@
       "v1.1.0",
       "v2.0.0",
       "v2.1.0",
-      "v2.1.1"
+      "v2.1.1",
+      "v2.1.2"
     ],
     "GameCopilotAI": [],
     "SnakeUSBIP": [
@@ -21,7 +22,8 @@
       "v1.4.3",
       "v1.4.4",
       "v1.4.5",
-      "v1.4.6"
+      "v1.4.6",
+      "v1.4.7"
     ],
     "USBAnywhere": [
       "v3.3.1",
@@ -35,7 +37,8 @@
       "v3.6.2",
       "v3.6.3",
       "v3.6.4",
-      "v3.6.5"
+      "v3.6.5",
+      "v3.6.6"
     ],
     "USBAnywhere-Android": [
       "v3.3.1",
@@ -46,12 +49,14 @@
       "v3.5.0",
       "v3.5.0-rc.1",
       "v3.5.1",
-      "v3.5.2"
+      "v3.5.2",
+      "v3.5.3"
     ],
     "USBAnywhere-Downloads": [
       "android-v3.5.0",
       "android-v3.5.1",
       "android-v3.5.2",
+      "android-v3.5.3",
       "client-v3.3.1",
       "client-v3.4.0",
       "client-v3.4.1",
@@ -60,6 +65,7 @@
       "client-v3.6.3",
       "client-v3.6.4",
       "client-v3.6.5",
+      "client-v3.6.6",
       "server-v3.3.1",
       "server-v3.3.2",
       "server-v3.5.0",
@@ -67,7 +73,8 @@
       "server-v3.5.2",
       "server-v3.5.3",
       "server-v3.5.4",
-      "server-v3.5.5"
+      "server-v3.5.5",
+      "server-v3.5.6"
     ],
     "USBAnywhere-Server": [
       "v3.3.0",
@@ -81,24 +88,28 @@
       "v3.5.2",
       "v3.5.3",
       "v3.5.4",
-      "v3.5.5"
+      "v3.5.5",
+      "v3.5.6"
     ],
     "VortiLuma": [
       "v2.0.0",
       "v2.1.0",
       "v2.1.1",
       "v2.1.2",
-      "v2.2.0"
+      "v2.2.0",
+      "v2.2.1"
     ],
     "aniimax-es": [],
     "aniimo-homeland-studio": [],
     "greenlight": [
       "v2.5.1",
-      "v2.6.0"
+      "v2.6.0",
+      "v2.6.1"
     ],
     "xenonstream": [
       "v1.0.0",
-      "v1.1.0"
+      "v1.1.0",
+      "v1.1.1"
     ]
   },
   "repos": [
