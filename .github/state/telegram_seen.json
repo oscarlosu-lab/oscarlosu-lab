@@ -23,7 +23,8 @@
       "v1.4.4",
       "v1.4.5",
       "v1.4.6",
-      "v1.4.7"
+      "v1.4.7",
+      "v1.4.8"
     ],
     "USBAnywhere": [
       "v3.3.1",
@@ -38,7 +39,8 @@
       "v3.6.3",
       "v3.6.4",
       "v3.6.5",
-      "v3.6.6"
+      "v3.6.6",
+      "v3.6.7"
     ],
     "USBAnywhere-Android": [
       "v3.3.1",
@@ -50,13 +52,15 @@
       "v3.5.0-rc.1",
       "v3.5.1",
       "v3.5.2",
-      "v3.5.3"
+      "v3.5.3",
+      "v3.5.4"
     ],
     "USBAnywhere-Downloads": [
       "android-v3.5.0",
       "android-v3.5.1",
       "android-v3.5.2",
       "android-v3.5.3",
+      "android-v3.5.4",
       "client-v3.3.1",
       "client-v3.4.0",
       "client-v3.4.1",
@@ -66,6 +70,7 @@
       "client-v3.6.4",
       "client-v3.6.5",
       "client-v3.6.6",
+      "client-v3.6.7",
       "server-v3.3.1",
       "server-v3.3.2",
       "server-v3.5.0",
@@ -74,7 +79,8 @@
       "server-v3.5.3",
       "server-v3.5.4",
       "server-v3.5.5",
-      "server-v3.5.6"
+      "server-v3.5.6",
+      "server-v3.5.7"
     ],
     "USBAnywhere-Server": [
       "v3.3.0",
@@ -89,7 +95,8 @@
       "v3.5.3",
       "v3.5.4",
       "v3.5.5",
-      "v3.5.6"
+      "v3.5.6",
+      "v3.5.7"
     ],
     "VortiLuma": [
       "v2.0.0",
@@ -109,7 +116,10 @@
     "xenonstream": [
       "v1.0.0",
       "v1.1.0",
-      "v1.1.1"
+      "v1.1.1",
+      "v1.2.0",
+      "v1.2.1",
+      "v1.3.0"
     ]
   },
   "repos": [
