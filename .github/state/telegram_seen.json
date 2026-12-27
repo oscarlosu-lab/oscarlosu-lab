@@ -10,7 +10,9 @@
       "v2.2.0"
     ],
     "GameCopilotAI": [],
-    "Poe2StashValuator": [],
+    "Poe2StashValuator": [
+      "v0.1.0-beta"
+    ],
     "SnakeUSBIP": [
       "v1.1.0",
       "v1.1.1",
